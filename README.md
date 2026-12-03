@@ -19,3 +19,4 @@ The project flow involves menu-based interaction, allowing users to navigate thr
 ![Screenshot 2026-01-31 122335](https://github.com/user-attachments/assets/3abf91ea-f412-4d9f-a83e-421aeb60e0ac)
 ![Screenshot 2026-01-31 122348](https://github.com/user-attachments/assets/506b6452-7d3a-43ce-89b1-1244e79fd892)
 
+<img width="1572" height="1072" alt="Screenshot 2026-12-03 154710" src="https://github.com/user-attachments/assets/1c25853f-31b8-489a-8c99-b223b6337a47" />
